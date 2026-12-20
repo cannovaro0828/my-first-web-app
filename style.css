@@ -1,0 +1,37 @@
+﻿/* ページ全体の基本的な見た目 */
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #f5f7fa;
+}
+
+/* 内容を中央にまとめます */
+.container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+button {
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  background-color: #2563eb;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+#message {
+  min-height: 1.6em;
+  font-weight: bold;
+}
